@@ -4,8 +4,8 @@
 
 | 英语 | 中文/翻译 | 原因 | 其他说明 | 应用 |
 | ---- | --------- | ---- | -------- | ---- |
-| Port / ports | Port | 保持英文，首字母大写 | 单个软件包为 port，集合为 Ports Collection；与真正的“端口”区分 | 全书 |
-| Ports Collection | Ports Collection | 保持英文 | 不译为“Port 集合” | 全书 |
+| Port / ports | Port | 保持英文，首字母大写 | 单个软件包为 port，集合为 Ports；与真正的“端口”区分 | 全书 |
+| Ports Collection | Ports | 保持英文 | 不译为“Port 集合” | 全书 |
 | distfile | distfile | 保持英文 | 分发文件的归档 | 全书 |
 | tarball | tarball | 保持英文 | | 全书 |
 | packing list | 打包列表 | 意译 | 指 pkg-plist 的内容 | 全书 |
