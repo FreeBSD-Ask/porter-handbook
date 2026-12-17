@@ -68,7 +68,7 @@ pre-install:
 
 ⑤ 如果分布式补丁不是相对于 `WRKSRC` 制作的，可能需要调整此项。
 
-⑥ 维护者；*必需*！这是自愿处理 Port 更新、构建故障的人，用户也可以向此人提问和报告缺陷。为尽可能保持 Ports Collection 的质量，我们不接受指派给 “[ports@FreeBSD.org](mailto:ports@FreeBSD.org)” 的新 Port。
+⑥ 维护者；*必需*！这是自愿处理 Port 更新、构建故障的人，用户也可以向此人提问和报告缺陷。为尽可能保持 Ports 的质量，我们不接受指派给 “[ports@FreeBSD.org](mailto:ports@FreeBSD.org)” 的新 Port。
 
 ⑦ 许可证——不应为空。
 
